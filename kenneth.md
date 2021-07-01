@@ -1,0 +1,1 @@
+[pdf](https://www.dropbox.com/s/fug7hl22xeeigpp/WHO-Pulse-Oximetry-Training-Manual-Final-Chinese.pdf?dl=1)
