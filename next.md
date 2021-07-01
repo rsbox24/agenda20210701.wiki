@@ -1,9 +1,10 @@
 ---
 ### trend: analog lora 3g  (base station)
-```
-https://doc.sm.tc/station/
-https://doc.sm.tc/station/tcproto.html
-```
+
+fyi:
+>https://doc.sm.tc/station/
+>>https://doc.sm.tc/station/tcproto.html
+
 ---
 #### fig1 <br>
 ![](https://doc.sm.tc/station/_images/system-overview.png)
