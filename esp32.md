@@ -43,12 +43,12 @@ cons:
 >https://www.rakwireless.com/en-us/wis-gate
 >>https://www.rakwireless.com/en-us/wis-node
 >>>
-
 fig31:<br>
-![](https://www.rakwireless.com/resources/products/lora-boards-and-nodes/rak7431-lorawan-bridge/topology.png?w=500&dpr=2&s=6994fb0e15eb7343bd9458cf8f9254ca)<br>
+![](https://circuitdigest.com/sites/default/files/projectimage_mic/Interfacing-ESP32-SX1278-LoRa-Module-with-ESP32.jpg)<br>
 
 fig32:<br>
-![]()<br>
+![](https://www.rakwireless.com/resources/products/lora-boards-and-nodes/rak7431-lorawan-bridge/topology.png?w=500&dpr=2&s=6994fb0e15eb7343bd9458cf8f9254ca)<br>
+
 
 fig33:<br>
 ![]()<br>
