@@ -24,3 +24,20 @@ recomment
 --femto gw 
 --distance 700m
 ```
+
+---
+fig11: <br>
+![](https://www.researchgate.net/profile/Euripides-Petrakis/publication/331789948/figure/fig1/AS:862596806754304@1582670513291/LoRaWare-ecosystem.ppm)
+
+fig12: <br>
+![](https://www.researchgate.net/profile/Euripides-Petrakis/publication/331789948/figure/fig2/AS:862596806746112@1582670513381/LoRa-gateway.ppm)
+
+fig13: <br>
+![](https://www.researchgate.net/profile/Euripides-Petrakis/publication/331789948/figure/fig3/AS:862596806762496@1582670513431/Network-server-MQTT-Broker-It-subscribes-to-payload-published-on-LoRa-gateway-bridge-In.ppm)
+
+fig14: <br>
+![](https://www.researchgate.net/profile/Euripides-Petrakis/publication/331789948/figure/fig4/AS:862596806737922@1582670513473/Connecting-IoT-devices-to-FIWARE.ppm)
+
+fig15: <br>
+![](https://www.researchgate.net/profile/Euripides-Petrakis/publication/331789948/figure/tbl1/AS:862596810944513@1582670514370/Response-time-for-each-service.png)
+
