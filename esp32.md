@@ -1,3 +1,5 @@
+
+```
 pilot run
 ---------
 esp32+lora rf module
@@ -17,10 +19,12 @@ cons:
 suggestion: 
 --(1) use other pure mcu as a replacement
 --(2) using lora module dev (w/o extra mcu)
+```
 
-
+---
+```
 production (current)
-----
+--------------------------------
 (preferred) 
 rak7431 lora class c with modbus 
 
@@ -34,3 +38,4 @@ cons:
 --std format of data
 --support read and write
 
+```
