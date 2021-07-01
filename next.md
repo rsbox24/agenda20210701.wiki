@@ -17,9 +17,10 @@ fyi:
 ---
 ### new research paper
 > Service_Oriented_Architecture_for_Interconnecting_LoRa_Devices_with_the_Cloud
-```
-https://www.researchgate.net/publication/331789948_Service_Oriented_Architecture_for_Interconnecting_LoRa_Devices_with_the_Cloud
+>>https://www.researchgate.net/publication/331789948_Service_Oriented_Architecture_for_Interconnecting_LoRa_Devices_with_the_Cloud
+
 recomment
-femto gw 
-distance 700m
+```lua
+--femto gw 
+--distance 700m
 ```
