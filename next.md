@@ -1,12 +1,16 @@
-trend: analog lora 3g  
 ---
-
+### trend: analog lora 3g  (base station)
+```
 https://doc.sm.tc/station/
 https://doc.sm.tc/station/tcproto.html
-
+```
 
 ---
+### new research paper
+> Service_Oriented_Architecture_for_Interconnecting_LoRa_Devices_with_the_Cloud
+```
 https://www.researchgate.net/publication/331789948_Service_Oriented_Architecture_for_Interconnecting_LoRa_Devices_with_the_Cloud
 recomment
 femto gw 
 distance 700m
+```
