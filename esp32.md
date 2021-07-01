@@ -1,6 +1,5 @@
-
+### Part I: pilot run (kick off)
 ```
-pilot run
 ---------
 esp32+lora rf module
 
@@ -22,10 +21,10 @@ suggestion:
 ```
 
 ---
-```
-production (current)
+### Part II: production (keep moving in current way)
+``
 --------------------------------
-(preferred) 
+(*preferred*) 
 rak7431 lora class c with modbus 
 
 key: 12v -24v voltage for modbus
@@ -37,5 +36,4 @@ cons:
 --command driving
 --std format of data
 --support read and write
-
 ```
