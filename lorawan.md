@@ -1,7 +1,5 @@
 ---
 ```
-ttps://www.researchgate.net/figure/Network-server-MQTT-Broker-It-subscribes-to-payload-published-on-LoRa-gateway-bridge-In_fig3_331789948
-
 security empowered
 commodity availability
 
@@ -36,8 +34,10 @@ https://www.programmersought.com/article/67116349935/#2、MQTT-SN协议
 3. CoAP protocol
 4. LwM2M protocol
 5. HTTP protocol
+(layer 3 [ip])
 
 6. LoRaWAN protocol
 7. NB-IoT protocol
+(layer 2 [hal Hardware Abstraction Layer])(KISS)
 
 ```
