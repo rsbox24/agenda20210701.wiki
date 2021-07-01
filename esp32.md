@@ -62,7 +62,7 @@ then, replace some parts one by one and step by step
 ```
 
 fig33:<br>
-![]()<br>
+![](https://www.rakwireless.com/resources/misc/ops/wisblock/main-image.png?s=94213c49397019e64628d9bcbe0f924e)<br>
 
 fig34:<br>
 ![]()
