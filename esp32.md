@@ -51,7 +51,7 @@ fig32:<br>
 
 ---
 ### why rak 
->https://www.rakwireless.com/en-us/wis-trio
+>https://www.rakwireless.com/en-us/company/wisblock-series
 >>https://www.rakwireless.com/en-us/wis-link
 >>>https://store.rakwireless.com/collections/accessories
 ```
