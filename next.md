@@ -4,6 +4,14 @@
 https://doc.sm.tc/station/
 https://doc.sm.tc/station/tcproto.html
 ```
+---
+#### fig1 <br>
+![](https://doc.sm.tc/station/_images/system-overview.png)
+
+---
+#### fig2:<br>
+![](https://doc.sm.tc/station/_images/proto-lns.png)
+
 
 ---
 ### new research paper
