@@ -16,11 +16,13 @@ data exchange:
 --cvs
 
 server base
+>general term
 --distribution
 --client-server
 --clusting
 --parallel/concurrent
 
+>professional addressing
 --failover tolerance (analog h/w watchdog) 
 --deadlock preventing (no-share memory)
 --scalibiltiy (mutli-nodes operation)
