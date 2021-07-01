@@ -14,6 +14,7 @@ fyi:
 ![](https://doc.sm.tc/station/_images/proto-lns.png)
 
 
+<!--
 ---
 ### new research paper
 > Service_Oriented_Architecture_for_Interconnecting_LoRa_Devices_with_the_Cloud
@@ -41,3 +42,4 @@ fig14: <br>
 fig15: <br>
 ![](https://www.researchgate.net/profile/Euripides-Petrakis/publication/331789948/figure/tbl1/AS:862596810944513@1582670514370/Response-time-for-each-service.png)
 
+-->
