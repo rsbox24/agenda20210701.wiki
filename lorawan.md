@@ -1,12 +1,14 @@
 ---
 ```
-security empowered
-commodity availability
+rules:
+--security empowered
+--commodity availability
+--lightweight
 
-
-db:
+db: (key-value non-SQL [no RDB SQL])
 --mongodb (current) 
 --redis
+(keep simple)
 
 data exchange:
 --json
